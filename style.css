@@ -1,0 +1,142 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background-color: white;
+}
+
+/* HEADER */
+.header {
+  background-color: #064789;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+/* NAVIGATION */
+.navbar {
+  background-color: #023e8a;
+  text-align: center;
+  padding: 15px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin: 20px;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  color: skyblue;
+}
+
+/* HOME */
+.home {
+  background-image: url("https://myfaultycompass.com/wp-content/uploads/IMG_0129-1-1024x768.jpg");
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  color: white;
+  padding: 100px 20px;
+}
+
+.explore {
+  background-color: #023e8a;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 20px;
+}
+
+/* ABOUT */
+.about {
+  padding: 30px;
+  text-align: center;
+}
+
+.about p {
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+/* GALLERY */
+.gallery {
+  background-color: #dff3ff;
+  padding: 30px;
+  text-align: center;
+}
+
+.images {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.picture {
+  background-color: white;
+  width: 30%;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.picture img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  transition: 0.3s;
+}
+
+.picture img:hover {
+  transform: scale(1.1);
+}
+
+/* CONTACT */
+.contact {
+  padding: 30px;
+  text-align: center;
+}
+
+form {
+  width: 50%;
+  margin: auto;
+  text-align: left;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  box-sizing: border-box;
+}
+
+textarea {
+  height: 100px;
+}
+
+button {
+  background-color: #064789;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0077b6;
+}
+
+/* FOOTER */
+.footer {
+  background-color: #064789;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
